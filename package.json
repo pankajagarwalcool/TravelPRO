@@ -1,0 +1,8 @@
+{
+  "name": "pro-cms-modern-business-website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo 'No build step required, deploying static files.' && exit 0"
+  }
+}
